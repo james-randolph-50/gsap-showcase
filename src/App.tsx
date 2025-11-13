@@ -1,11 +1,11 @@
 import './App.css'
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
+import BounceText from './components/BounceText';
 
 gsap.registerPlugin(useGSAP);
 
 function App() {
-
 
 useGSAP(() => {
   
@@ -21,6 +21,8 @@ useGSAP(() => {
       <div className='container'>
         <h2 className="title">This should flip</h2>
       </div>
+      <BounceText text={"This should bounce"} />
+      <BounceText text={"so should this"} />
      
     </>
   )
